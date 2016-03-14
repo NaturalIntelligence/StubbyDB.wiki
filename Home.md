@@ -22,3 +22,4 @@ Features in summary:
 * **DB sets**: Create response skeletons and fill the data from data table like dbsets.
 * **Minimal config**: Stubby DB comes with default configuration. And it tries to resolve configs from a directory automatically.
 * **Easy set up**: just one line setup and one line start up.
+* **Logs**: It comes with some default on screen colourful logging and basic file based logging. So you can find out which request actually matched or which file was actually responded. So you can correct your mistakes
