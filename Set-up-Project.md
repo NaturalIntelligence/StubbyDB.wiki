@@ -1,8 +1,12 @@
 Project directory structure:
 
 	Project
-	 |_ dbsets
-	 |_ dumps
-	 |_ mappings
-	 |_ stubs
-	 |_ logs
+	 |__ dbsets/
+	 |__ dumps/
+	 |__ mappings/
+	 |__ stubs/
+	 |__ logs/
+	 |__ config.json
+
+
+**Note**: You can have different directory structure. Just update relevant paths in config.json or via relevant command line options
