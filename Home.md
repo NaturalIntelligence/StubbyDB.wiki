@@ -1,0 +1,24 @@
+[Stubby DB](https://github.com/NaturalIntelligence/StubbyDB) helps you to stub HTTP(s) calls. You can make stubbed data service for SOAP or REST calls in few minutes. Basic functionality is somewhat similar to [stubby4j](https://github.com/azagniotov/stubby4j). But it has so many other features.
+
+In addition of features it has for end user, it's code base is very small. Any developer can participate in this to make it more useful.
+
+Features in summary:
+* **Mappings** : Request Response mappings
+   * Multiple mappings files
+   * Short notations
+   * Default mapping
+* **Strategy**: Strategy to select desire response file.
+   * first-found
+   * Random
+   * Round-robin
+   * Many other strategies are in development
+* **Latency**: Custom delay in response
+* **Dynamic Response**
+   * Dynamically select response file
+   * Capture some part of the request and use it in response body or response headers.
+   * Fill the response from dbset (consider it as data table). Use the response file as skeleton.
+* **Dumps**: Construct response from multiple files
+   * Decide at runtime which dump has to be included.
+* **DB sets**: Create response skeletons and fill the data from data table like dbsets.
+* **Minimal config**: Stubby DB comes with default configuration. And it tries to resolve configs from a directory automatically.
+* **Easy set up**: just one line setup and one line start up.
