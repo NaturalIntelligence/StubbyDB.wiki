@@ -23,3 +23,5 @@ Features in summary:
 * **Minimal config**: Stubby DB comes with default configuration. And it tries to resolve configs from a directory automatically.
 * **Easy set up**: just one line setup and one line start up.
 * **Logs**: It comes with some default on screen colourful logging and basic file based logging. So you can find out which request actually matched or which file was actually responded. So you can correct your mistakes
+* **Debug**: Add the 'debug=true' query parameter with any request and see what is going on behind the scenes
+* **Auto config**: StubbyDB can prepare configuration based on directory structure.
