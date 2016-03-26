@@ -51,17 +51,21 @@ That's all
 	Report a bug    : https://github.com/NaturalIntelligence/StubbyDB/issues
 
 ## Example
+ `stubbydb`
 
-To run stubbydb with default configuration. 
+   if config.json presents in current directory, build configuration from that else from current directory structure
+ 
+ `stubbydb -d project-directory-path -c config.json`
 
-`$cd project-folder`
-`$stubbydb`
+   build configuration on the basis of config.json presents on specified path
+   project-directory-path can be relative or absolute
+ 
+ `stubbydb -d project-directory-path`
 
-It expects that you follow the desire directory structure. Or you should have config.json in current directory.
+   build configuration on the basis of directory structure
+   project-directory-path can be relative or absolute
+ 
+ `stubbydb -c config.json`
 
-If you want to run stubbydb from different location
-
-`$stubbydb -d project\location -p 9999`
-
-You can skip -p option if you want to run stubbydb on port 7777
+   build configuration on the basis of config.json presents in current directory
 
