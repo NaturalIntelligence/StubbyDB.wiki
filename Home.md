@@ -1,3 +1,5 @@
+![StubbyDB logo](http://naturalintelligence.github.io/StubbyDB/assets/img/stubbydb_logo_200.png)
+
 [Stubby DB](https://github.com/NaturalIntelligence/StubbyDB) helps you to stub HTTP(s) calls. You can make stubbed data service for SOAP or REST calls in few minutes. Basic functionality is somewhat similar to [stubby4j](https://github.com/azagniotov/stubby4j). But it has so many other features.
 
 In addition of features it has for end user, it's code base is very small. Any developer can participate in this to make it more useful.
